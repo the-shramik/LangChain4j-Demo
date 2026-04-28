@@ -1,0 +1,5 @@
+runtime: java25
+
+env_variables:
+  ANTHROPIC_API_KEY: "sk-ant-api03-your-key"
+  SERVER_PORT: "8080"
